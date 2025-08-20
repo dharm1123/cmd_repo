@@ -1,0 +1,8 @@
+Description     : Contains data or articles related to various sports topics.
+Type            : Plain Text
+Encoding        : UTF-8
+Author          : Shreel Faldu
+Created Date    : 2025-06-13
+Last Modified   : 2025-06-13
+Record Count    : [Fill in manually]
+Usage           : Used for training or processing sports-related content.
